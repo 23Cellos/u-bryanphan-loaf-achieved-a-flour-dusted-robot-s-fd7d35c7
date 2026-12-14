@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/23Cellos/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/rank.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/leaderboard)
 [![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/23Cellos/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/reward.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
 
-A programmatic PIL illustration of a tiny, earnest kitchen robot — apron and
+A programmatic standard-library illustration of a tiny, earnest kitchen robot — apron and
 face dusted in flour, one glowing eye wide with hope and the other squinting
 with pride — hoisting a hilariously lopsided sourdough loaf overhead on a
 wooden board. The loaf sags and droops over the board's edge, a crumb about
@@ -17,9 +17,11 @@ sits on the warm wooden counter beside a mixing bowl.
 python3 main.py
 ```
 
-Requires Python 3 and Pillow (`pip install Pillow`). No external images,
-fonts, or network access are used; every shape is drawn with PIL at 2x
-supersampling and downscaled to a smooth 1024x1024 finish.
+Requires only Python 3's standard library (`math`, `random`, `struct`,
+`zlib`) — no third-party packages, external images, fonts, or network
+access are used. Every shape is rasterised into a hand-rolled RGB pixel
+buffer at 2x supersampling and box-downscaled to a smooth 1024x1024
+finish, then encoded as PNG with `zlib`.
 
 ## Output
 

@@ -45,8 +45,9 @@ serves that order.
 
 - Warm bakery palette throughout: cream-to-peach wall gradient, sage tile
   backsplash, wooden countertop and cabinetry, terracotta bowl.
-- Soft sunlight shaft from the window, gentle contact shadows, blurred
-  eye-glow halos and flour-cloud overlays give the flat PIL shapes a
+- Soft sunlight shaft from the window, gentle contact shadows, radial
+  eye-glow halos and flour-cloud overlays give the flat shapes a
   believable, cosy animated-film feel.
-- Everything is drawn at 2x (2048x2048) and Lanczos-downscaled, so edges
+- Everything is drawn at 2x (2048x2048) into a hand-rolled pixel buffer
+  using only the Python standard library, then box-downscaled, so edges
   stay smooth and the PNG compresses well under the size gate.
